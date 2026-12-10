@@ -37,7 +37,7 @@ RUN python -m venv /opt/venv \
 
 USER root
 
-ARG COMFYUI_VERSION=v0.47.0
+ARG COMFYUI_VERSION=v0.48.0
 RUN git clone --depth 1 --branch "$COMFYUI_VERSION" https://github.com/comfyanonymous/ComfyUI /opt/comfyui
 
 COPY custom_nodes.txt /opt/custom_nodes.txt
