@@ -1,2 +1,2 @@
-https://github.com/gokayfem/ComfyUI-fal-API afc8c5dad63fab3139cf36d8615f5446843d03ac
+https://github.com/gokayfem/ComfyUI-fal-API 14886ae354edd0007fe3c584a7da332cd08f03d2
 https://github.com/Aryan185/ComfyUI-ExternalAPI-Helpers 0efcb5e28c15a60c39784c3a86f5e1a21fe5646a
